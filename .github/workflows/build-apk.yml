@@ -1,3 +1,4 @@
+# Build workflow for the uploaded v0.6 source archive.
 name: Build God's Eye APK
 
 on:
