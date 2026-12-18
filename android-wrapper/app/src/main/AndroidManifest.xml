@@ -3,8 +3,8 @@
     <application
         android:allowBackup="true"
         android:label="God's Eye"
-        android:icon="@drawable/godseye_logo"
-        android:roundIcon="@drawable/godseye_logo"
+        android:icon="@drawable/godseye_app_icon"
+        android:roundIcon="@drawable/godseye_app_icon"
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:usesCleartextTraffic="false">
         <activity
